@@ -183,7 +183,7 @@ starlight-toc a[aria-current='true'] {
 
 /* Keep the logo a fixed size even though the header is two rows tall */
 header .site-title img {
-  height: 1.6rem;
+  height: 1.75rem;
   width: auto;
 }
 
