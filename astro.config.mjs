@@ -11,7 +11,12 @@ export default defineConfig({
     starlight({
       title: 'APIwiz Docs',
       description: 'Guides, tutorials and reference for the APIwiz API platform.',
-      logo: { src: './src/assets/apiwiz-mark.png', alt: 'APIwiz' },
+      logo: {
+        light: './src/assets/apiwiz-docs-logo-light.svg',
+        dark: './src/assets/apiwiz-docs-logo-dark.svg',
+        alt: 'APIwiz docs',
+        replacesTitle: true,
+      },
       favicon: '/favicon.png',
       head: [{ tag: 'link', attrs: { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' } }],
       expressiveCode: {
